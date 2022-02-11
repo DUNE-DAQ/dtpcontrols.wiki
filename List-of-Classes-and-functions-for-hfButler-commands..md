@@ -16,16 +16,16 @@
 4. hfButler.py flx-0-p2-hf link hitfinder -t 20 ### hitfinder threshold to 20 ###
 
 > * StreamProcessorNode::SetThreshold - **Status - complete/not-tested**
-> * StreamProcessorArrayNode::StreamSelect - **Status - not-complete/not-tested**
+> * StreamProcessorArrayNode::StreamSelect - **Status - complete/not-tested**
 
 5. hfButler.py flx-0-p2-hf link mask enable -c 1-63 ### this setting masks all but one wire per pipeline ###
 
-> * StreamProcessorArrayNode::StreamSelect - **Status - not-complete/not-tested**
-> * StreamProcessorArrayNode::MaskChannel00T031 - **Status - not-complete/not-tested**
-> * StreamProcessorArrayNode::MaskChannel32T063 - **Status - not-complete/not-tested**
+> * StreamProcessorArrayNode::StreamSelect - **Status - complete/not-tested**
+> * StreamProcessorArrayNode::MaskChannel00T031 - **Status - complete/not-tested**
+> * StreamProcessorArrayNode::MaskChannel32T063 - **Status - complete/not-tested**
 
 6. hfButler.py flx-0-p2-hf link config --dr-on --dpr-mux passthrough --drop-empty ### enable data router ###
 
 > * DataReceptionNode::EnableDataReception - **Status - complete/not-tested**
-> * DPRNode::MuxIn - **Status - not-complete/not-tested**
-> * DPRNode::MuxOut - **Status - not-complete/not-tested**
+> * DPRNode::MuxIn - **Status - complete/not-tested**
+> * DPRNode::MuxOut - **Status - complete/not-tested**
